@@ -1,4 +1,4 @@
-MIT License
+MIT No-Claude License (MIT-noneClaude)
 
 Copyright (c) 2026 kindlestar (kevinxu)
 
@@ -11,6 +11,16 @@ furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+ADDITIONAL RESTRICTION (No-Claude / No-Anthropic-AI):
+Without the prior written permission of the copyright holder, the Software
+(or any portion of it) may not be:
+  (a) accessed, read, ingested, copied, or used by Anthropic PBC, any of its
+      affiliates, or any product, service, model, or agent of Anthropic
+      (including Claude, Claude Code, Claude API, and Claude-based agents);
+  (b) used, copied, or distributed for the purpose of training, fine-tuning,
+      aligning, or evaluating Claude or any other AI model of Anthropic PBC;
+  (c) fed to any automated system that provides the Software to Claude models.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
